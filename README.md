@@ -1331,6 +1331,8 @@ by Leveraging Uncertainty-Based Learning Difficulties"*, Jeong et al., *CVPRW, 2
 
    * **PPMStereo**: *"PPMStereo: Pick-and-Play Memory Construction for Consistent Dynamic Stereo Matching"*, Wang et al., *NeurIPS, 2025*. [[Paper](https://arxiv.org/pdf/2510.20178)] [[Code](https://github.com/cocowy1/PPMStereo)] [[Bibtex](./bibliography/PPMStereo.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=PPMStereo%3A+Pick-and-Play+Memory+Construction+for+Consistent+Dynamic+Stereo+Matching&btnG=)]
 
+   * **DEQ-Stereo**: *"DEQ-Stereo: Deep Equilibrium Video Stereo Matching via Adaptive Convergence"*, Han et al., *ACCV, 2026*. [[Paper](https://arxiv.org/abs/2610.39701)] [[Bibtex](./bibliography/DEQ-Stereo.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=DEQ-Stereo%3A+Deep+Equilibrium+Video+Stereo+Matching+via+Adaptive+Convergence&btnG=)]
+
 </details>
 
 <details open id="continuous-estimation">
