@@ -845,6 +845,8 @@ by Leveraging Uncertainty-Based Learning Difficulties"*, Jeong et al., *CVPRW, 2
 
 * **OpticalExpansion**: *"Learning Optical Expansion from Scale Matching"*, Ling et al., *CVPR, 2023*. [[Paper](http://openaccess.thecvf.com/content/CVPR2023/papers/Ling_Learning_Optical_Expansion_From_Scale_Matching_CVPR_2023_paper.pdf)] [[Bibtex](./bibliography/OpticalExpansion.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Learning+Optical+Expansion+from+Scale+Matching&btnG=)]
 
+* **FoundationFlow**: *"FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation"*, Shen et al., *arXiv, 2026*. [[Paper](https://arxiv.org/abs/2612.02196)] [[WebPage](https://nvidia-isaac.github.io/FoundationFlow/)] [[Bibtex](./bibliography/FoundationFlow.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=FoundationFlow%3A+Simple%2C+Direct%2C+and+Zero-Shot+Scene+Flow+Estimation&btnG=)]
+
 
 
 </details>
