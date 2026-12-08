@@ -1,0 +1,6 @@
+@article{zhang2026stereovit,
+  title   = {StereoViT: Stereo Vision Transformer for Robust Robot Manipulation},
+  author  = {Zhang, Dingxi and Gavryushin, Alexey and Schiele, Bernt and Pollefeys, Marc and Xu, Haofei},
+  journal = {arXiv preprint arXiv:2612.07985},
+  year    = {2026}
+}

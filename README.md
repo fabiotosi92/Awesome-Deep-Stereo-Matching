@@ -590,6 +590,8 @@ If you find this repository valuable, please consider [citing](#fountain_pen-cit
 
    * **SGT**: *"Stereo Geometry Transformer"*, Jing et al., *arXiv, 2026*. [[Paper](https://arxiv.org/abs/2612.01501)] [[Code](https://github.com/TomTomTommi/SGT)] [[WebPage](https://tomtomtommi.github.io/SGT)] [[Bibtex](./bibliography/SGT.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=Stereo+Geometry+Transformer&btnG=)]
 
+   * **StereoViT**: *"StereoViT: Stereo Vision Transformer for Robust Robot Manipulation"*, Zhang et al., *arXiv, 2026*. [[Paper](https://arxiv.org/abs/2612.07985)] [[Code](https://github.com/cvg/stereovit)] [[WebPage](https://kristen-z.github.io/projects/stereovit/)] [[Bibtex](./bibliography/StereoViT.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=StereoViT%3A+Stereo+Vision+Transformer+for+Robust+Robot+Manipulation&btnG=)]
+
 
   </details>
 
