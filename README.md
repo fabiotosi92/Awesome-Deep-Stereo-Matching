@@ -1607,6 +1607,8 @@ Rectification", Gong et al., *CVPR, 2025*. [[Paper](https://openaccess.thecvf.co
 
 * **MultiHeadDepth-HomoDepth**: "Efficient Depth Estimation for Unstable Stereo Camera Systems on AR Glasses", Liu et al., *CVPR, 2025*. [[Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Efficient_Depth_Estimation_for_Unstable_Stereo_Camera_Systems_on_AR_CVPR_2025_paper.pdf)] [[Code](https://github.com/UCI-ISA-Lab/MultiHeadDepth-HomoDepth)] [[Bibtex](./bibliography/MultiHeadDepth-HomoDepth.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Efficient+Depth+Estimation+for+Unstable+Stereo+Camera+Systems+on+AR+Glasses&btnG=)]
 
+* **StereoVLM**: *"StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning"*, Yan et al., *arXiv, 2026*. [[Paper](https://arxiv.org/abs/2611.27915)] [[WebPage](https://xpeng-robotics.github.io/stereovlm/)] [[Bibtex](./bibliography/StereoVLM.txt)] [[Google Scholar](https://scholar.google.com/scholar?hl=it&as_sdt=0%2C5&q=StereoVLM%3A+Binocular+Vision-Language+Models+for+Metric+3D+Spatial+Reasoning&btnG=)]
+
 </details>
 
 
